@@ -10,3 +10,4 @@ create table student(student_id int primary key auto_increment,
 
 desc student;
 
+select * from student;
